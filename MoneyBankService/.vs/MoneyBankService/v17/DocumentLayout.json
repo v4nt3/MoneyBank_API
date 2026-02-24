@@ -1,0 +1,476 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{70A5A46E-7E78-4E43-813D-39AB5D548FAA}|MoneyBankService.Api\\MoneyBankService.Api.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70A5A46E-7E78-4E43-813D-39AB5D548FAA}|MoneyBankService.Api\\MoneyBankService.Api.csproj|solutionrelative:moneybankservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70A5A46E-7E78-4E43-813D-39AB5D548FAA}|MoneyBankService.Api\\MoneyBankService.Api.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{70A5A46E-7E78-4E43-813D-39AB5D548FAA}|MoneyBankService.Api\\MoneyBankService.Api.csproj|solutionrelative:moneybankservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gisse\\Downloads\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB25E49B-AF92-40BA-B450-05ADBBC77659}|MoneyBankService.Infrastructure\\MoneyBankService.Infrastructure.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.infrastructure\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB25E49B-AF92-40BA-B450-05ADBBC77659}|MoneyBankService.Infrastructure\\MoneyBankService.Infrastructure.csproj|solutionrelative:moneybankservice.infrastructure\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70A5A46E-7E78-4E43-813D-39AB5D548FAA}|MoneyBankService.Api\\MoneyBankService.Api.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.api\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70A5A46E-7E78-4E43-813D-39AB5D548FAA}|MoneyBankService.Api\\MoneyBankService.Api.csproj|solutionrelative:moneybankservice.api\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70A5A46E-7E78-4E43-813D-39AB5D548FAA}|MoneyBankService.Api\\MoneyBankService.Api.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.api\\middleware\\exceptionmiddlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70A5A46E-7E78-4E43-813D-39AB5D548FAA}|MoneyBankService.Api\\MoneyBankService.Api.csproj|solutionrelative:moneybankservice.api\\middleware\\exceptionmiddlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70A5A46E-7E78-4E43-813D-39AB5D548FAA}|MoneyBankService.Api\\MoneyBankService.Api.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.api\\extensions\\moduleextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70A5A46E-7E78-4E43-813D-39AB5D548FAA}|MoneyBankService.Api\\MoneyBankService.Api.csproj|solutionrelative:moneybankservice.api\\extensions\\moduleextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB25E49B-AF92-40BA-B450-05ADBBC77659}|MoneyBankService.Infrastructure\\MoneyBankService.Infrastructure.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.infrastructure\\repositories\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB25E49B-AF92-40BA-B450-05ADBBC77659}|MoneyBankService.Infrastructure\\MoneyBankService.Infrastructure.csproj|solutionrelative:moneybankservice.infrastructure\\repositories\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.application\\validators\\accountvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|solutionrelative:moneybankservice.application\\validators\\accountvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.application\\interfaces\\repositories\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|solutionrelative:moneybankservice.application\\interfaces\\repositories\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.application\\interfaces\\iaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|solutionrelative:moneybankservice.application\\interfaces\\iaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC38985D-7B2C-4DC0-93C4-C0CE369FF4E5}|MoneyBankService.Domain\\MoneyBankService.Domain.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.domain\\common\\entitybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC38985D-7B2C-4DC0-93C4-C0CE369FF4E5}|MoneyBankService.Domain\\MoneyBankService.Domain.csproj|solutionrelative:moneybankservice.domain\\common\\entitybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC38985D-7B2C-4DC0-93C4-C0CE369FF4E5}|MoneyBankService.Domain\\MoneyBankService.Domain.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.domain\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC38985D-7B2C-4DC0-93C4-C0CE369FF4E5}|MoneyBankService.Domain\\MoneyBankService.Domain.csproj|solutionrelative:moneybankservice.domain\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC38985D-7B2C-4DC0-93C4-C0CE369FF4E5}|MoneyBankService.Domain\\MoneyBankService.Domain.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.domain\\entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC38985D-7B2C-4DC0-93C4-C0CE369FF4E5}|MoneyBankService.Domain\\MoneyBankService.Domain.csproj|solutionrelative:moneybankservice.domain\\entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.application\\validators\\transactionvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|solutionrelative:moneybankservice.application\\validators\\transactionvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.application\\dtos\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|solutionrelative:moneybankservice.application\\dtos\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.application\\dtos\\transactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|solutionrelative:moneybankservice.application\\dtos\\transactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.application\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|solutionrelative:moneybankservice.application\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.application\\mappers\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|solutionrelative:moneybankservice.application\\mappers\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.application\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|solutionrelative:moneybankservice.application\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.application\\exceptions\\internalservererrorexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|solutionrelative:moneybankservice.application\\exceptions\\internalservererrorexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.application\\exceptions\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|solutionrelative:moneybankservice.application\\exceptions\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.application\\exceptions\\badrequestexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|solutionrelative:moneybankservice.application\\exceptions\\badrequestexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.application\\common\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|solutionrelative:moneybankservice.application\\common\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.application\\moneybankservice.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F6BFA5CF-44AA-41E3-BAD4-1D999C19ADC1}|MoneyBankService.Application\\MoneyBankService.Application.csproj|solutionrelative:moneybankservice.application\\moneybankservice.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB25E49B-AF92-40BA-B450-05ADBBC77659}|MoneyBankService.Infrastructure\\MoneyBankService.Infrastructure.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.infrastructure\\common\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB25E49B-AF92-40BA-B450-05ADBBC77659}|MoneyBankService.Infrastructure\\MoneyBankService.Infrastructure.csproj|solutionrelative:moneybankservice.infrastructure\\common\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB25E49B-AF92-40BA-B450-05ADBBC77659}|MoneyBankService.Infrastructure\\MoneyBankService.Infrastructure.csproj|c:\\users\\gisse\\onedrive\\documentos\\universidad\\servicios\\community\\exams\\exam-03\\moneybankservice\\moneybankservice.infrastructure\\moneybankservice.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AB25E49B-AF92-40BA-B450-05ADBBC77659}|MoneyBankService.Infrastructure\\MoneyBankService.Infrastructure.csproj|solutionrelative:moneybankservice.infrastructure\\moneybankservice.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Downloads\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\Downloads\\Program.cs",
+              "ToolTip": "C:\\Users\\gisse\\Downloads\\Program.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\Downloads\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T00:33:36.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AccountValidator.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Validators\\AccountValidator.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Application\\Validators\\AccountValidator.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Validators\\AccountValidator.cs",
+              "RelativeToolTip": "MoneyBankService.Application\\Validators\\AccountValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T04:27:14.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EntityBase.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Domain\\Common\\EntityBase.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Domain\\Common\\EntityBase.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Domain\\Common\\EntityBase.cs",
+              "RelativeToolTip": "MoneyBankService.Domain\\Common\\EntityBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T03:54:36.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Infrastructure\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Infrastructure\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Infrastructure\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "MoneyBankService.Infrastructure\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T21:35:47.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "MoneyBankService.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Api\\appsettings.json",
+              "RelativeToolTip": "MoneyBankService.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-17T23:32:43.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Api\\Program.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Api\\Program.cs",
+              "RelativeToolTip": "MoneyBankService.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T21:36:10.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AccountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Infrastructure\\Repositories\\AccountRepository.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Infrastructure\\Repositories\\AccountRepository.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Infrastructure\\Repositories\\AccountRepository.cs",
+              "RelativeToolTip": "MoneyBankService.Infrastructure\\Repositories\\AccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T22:47:08.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ModuleExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Api\\Extensions\\ModuleExtensions.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Api\\Extensions\\ModuleExtensions.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Api\\Extensions\\ModuleExtensions.cs",
+              "RelativeToolTip": "MoneyBankService.Api\\Extensions\\ModuleExtensions.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T22:51:37.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExceptionMiddlewareExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Api\\Middleware\\ExceptionMiddlewareExtensions.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Api\\Middleware\\ExceptionMiddlewareExtensions.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Api\\Middleware\\ExceptionMiddlewareExtensions.cs",
+              "RelativeToolTip": "MoneyBankService.Api\\Middleware\\ExceptionMiddlewareExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T23:06:30.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountsController.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Api\\Controllers\\AccountsController.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Api\\Controllers\\AccountsController.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Api\\Controllers\\AccountsController.cs",
+              "RelativeToolTip": "MoneyBankService.Api\\Controllers\\AccountsController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwCkAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T21:48:09.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TransactionValidator.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Validators\\TransactionValidator.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Application\\Validators\\TransactionValidator.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Validators\\TransactionValidator.cs",
+              "RelativeToolTip": "MoneyBankService.Application\\Validators\\TransactionValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T04:27:41.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Domain\\Entities\\Account.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Domain\\Entities\\Account.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Domain\\Entities\\Account.cs",
+              "RelativeToolTip": "MoneyBankService.Domain\\Entities\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T21:09:27.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Domain\\Entities\\Transaction.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Domain\\Entities\\Transaction.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Domain\\Entities\\Transaction.cs",
+              "RelativeToolTip": "MoneyBankService.Domain\\Entities\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T03:58:14.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IAccountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Interfaces\\Repositories\\IAccountRepository.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Application\\Interfaces\\Repositories\\IAccountRepository.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Interfaces\\Repositories\\IAccountRepository.cs",
+              "RelativeToolTip": "MoneyBankService.Application\\Interfaces\\Repositories\\IAccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T04:23:34.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IAccountService.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Interfaces\\IAccountService.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Application\\Interfaces\\IAccountService.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Interfaces\\IAccountService.cs",
+              "RelativeToolTip": "MoneyBankService.Application\\Interfaces\\IAccountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T22:08:18.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AccountDTO.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\DTOs\\AccountDTO.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Application\\DTOs\\AccountDTO.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\DTOs\\AccountDTO.cs",
+              "RelativeToolTip": "MoneyBankService.Application\\DTOs\\AccountDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T04:18:42.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TransactionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\DTOs\\TransactionDTO.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Application\\DTOs\\TransactionDTO.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\DTOs\\TransactionDTO.cs",
+              "RelativeToolTip": "MoneyBankService.Application\\DTOs\\TransactionDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T04:19:40.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Services\\AccountService.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Application\\Services\\AccountService.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Services\\AccountService.cs",
+              "RelativeToolTip": "MoneyBankService.Application\\Services\\AccountService.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAwwLEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T22:11:56.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Mappers\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Application\\Mappers\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Mappers\\MappingProfile.cs",
+              "RelativeToolTip": "MoneyBankService.Application\\Mappers\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T04:24:21.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Application\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "MoneyBankService.Application\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T21:57:07.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "InternalServerErrorException.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Exceptions\\InternalServerErrorException.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Application\\Exceptions\\InternalServerErrorException.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Exceptions\\InternalServerErrorException.cs",
+              "RelativeToolTip": "MoneyBankService.Application\\Exceptions\\InternalServerErrorException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T21:56:52.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BusinessException.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Exceptions\\BusinessException.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Application\\Exceptions\\BusinessException.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Exceptions\\BusinessException.cs",
+              "RelativeToolTip": "MoneyBankService.Application\\Exceptions\\BusinessException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T21:56:33.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BadRequestException.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Exceptions\\BadRequestException.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Application\\Exceptions\\BadRequestException.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Exceptions\\BadRequestException.cs",
+              "RelativeToolTip": "MoneyBankService.Application\\Exceptions\\BadRequestException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T21:56:18.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Common\\IRepository.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Application\\Common\\IRepository.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\Common\\IRepository.cs",
+              "RelativeToolTip": "MoneyBankService.Application\\Common\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T04:17:45.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MoneyBankService.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\MoneyBankService.Application.csproj",
+              "RelativeDocumentMoniker": "MoneyBankService.Application\\MoneyBankService.Application.csproj",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Application\\MoneyBankService.Application.csproj",
+              "RelativeToolTip": "MoneyBankService.Application\\MoneyBankService.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-24T04:15:35.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Infrastructure\\Common\\Repository.cs",
+              "RelativeDocumentMoniker": "MoneyBankService.Infrastructure\\Common\\Repository.cs",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Infrastructure\\Common\\Repository.cs",
+              "RelativeToolTip": "MoneyBankService.Infrastructure\\Common\\Repository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T22:44:22.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MoneyBankService.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Infrastructure\\MoneyBankService.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "MoneyBankService.Infrastructure\\MoneyBankService.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\gisse\\OneDrive\\Documentos\\Universidad\\Servicios\\Community\\Exams\\Exam-03\\MoneyBankService\\MoneyBankService.Infrastructure\\MoneyBankService.Infrastructure.csproj",
+              "RelativeToolTip": "MoneyBankService.Infrastructure\\MoneyBankService.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-17T21:17:37.64Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
